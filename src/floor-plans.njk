@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+title: Floor Plans
+description: Explore two- and three-bedroom townhome floor plans at The Lafayette.
+permalink: /floor-plans/
+---
+<section class="hero" data-ms-section="plans-intro" data-ms-layout="hero/minimal-left">
+  <h1 data-ms-field="headline">Find your floor plan.</h1>
+  <p class="lede" data-ms-field="lede">Three layouts, each with a private entrance and full-size laundry.</p>
+</section>
+
+{% include "components/promo-banner.njk" %}
+
+<section class="plans" data-ms-section="plan-cards" data-ms-layout="cards/3-up">
+  {% for plan in floorPlans %}
+  <div class="plan-card" data-ms-record="floor-plan:{{ plan.slug }}">
+    <h3 data-ms-field="name">{{ plan.name }}</h3>
+    <p class="specs" data-ms-field="specs">{{ plan.bedrooms }} bed · {{ plan.bathrooms }} bath · {{ plan.sqft }} sq ft</p>
+    <p class="price" data-ms-field="price">{{ plan.price }}</p>
+  </div>
+  {% endfor %}
+</section>

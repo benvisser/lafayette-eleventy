@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #2f4f3e;
+  --color-primary-dark: #213a2d;
+  --color-accent: #c08a3e;
+  --color-ink: #1d1d1f;
+  --color-body: #44443f;
+  --color-muted: #76766f;
+  --color-canvas: #fdfcf9;
+  --color-surface: #f3f1ea;
+  --color-hairline: #e2dfd6;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Source Sans 3", -apple-system, sans-serif;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+}

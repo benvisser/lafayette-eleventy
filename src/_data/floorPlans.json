@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "the-grant",
+    "name": "The Grant",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "sqft": 1180,
+    "price": "From $1,895/mo",
+    "available": true
+  },
+  {
+    "slug": "the-monroe",
+    "name": "The Monroe",
+    "bedrooms": 2,
+    "bathrooms": 2.5,
+    "sqft": 1340,
+    "price": "From $2,195/mo",
+    "available": true
+  },
+  {
+    "slug": "the-harrison",
+    "name": "The Harrison",
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "sqft": 1610,
+    "price": "From $2,650/mo",
+    "available": false
+  }
+]
