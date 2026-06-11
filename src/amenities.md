@@ -16,4 +16,6 @@ The rooftop commons is open to every resident from six in the morning to midnigh
 
 Downstairs you'll find a package room with cold storage, bike storage with a repair stand, and a dog wash station by the rear entrance.
 
+<img class="prose-img" src="/img/amenities-deck.jpg" alt="The rooftop commons deck in evening light">
+
 </div>

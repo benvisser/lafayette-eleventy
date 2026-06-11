@@ -6,7 +6,9 @@
     "bathrooms": 2,
     "sqft": 1180,
     "price": "From $1,895/mo",
-    "available": true
+    "available": true,
+    "image": "/img/plan-the-grant.jpg",
+    "imageAlt": "The Grant \u2014 twin gabled cedar volumes at the waterline"
   },
   {
     "slug": "the-monroe",
@@ -15,7 +17,9 @@
     "bathrooms": 2.5,
     "sqft": 1340,
     "price": "From $2,195/mo",
-    "available": true
+    "available": true,
+    "image": "/img/plan-the-monroe.jpg",
+    "imageAlt": "The Monroe \u2014 floor-to-ceiling glass at sunset"
   },
   {
     "slug": "the-harrison",
@@ -24,6 +28,8 @@
     "bathrooms": 2.5,
     "sqft": 1610,
     "price": "From $2,650/mo",
-    "available": false
+    "available": false,
+    "image": "/img/plan-the-harrison.jpg",
+    "imageAlt": "The Harrison \u2014 a dramatic angled roofline in the trees"
   }
 ]

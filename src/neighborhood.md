@@ -14,4 +14,6 @@ permalink: /neighborhood/
 
 The Lafayette sits on a quiet block three minutes from the Midtown green line stop. Most residents walk to work, the park, or one of nine restaurants within four blocks.
 
+<img class="prose-img" src="/img/neighborhood-street.jpg" alt="Neighbors talking outside a timber-clad Lafayette entrance">
+
 </div>

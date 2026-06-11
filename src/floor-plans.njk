@@ -5,6 +5,7 @@ description: Explore two- and three-bedroom townhome floor plans at The Lafayett
 permalink: /floor-plans/
 ---
 <section class="hero" data-ms-section="plans-intro" data-ms-layout="hero/minimal-left">
+  <span class="eyebrow" data-ms-field="eyebrow">Three layouts &middot; Now leasing</span>
   <h1 data-ms-field="headline">Find your floor plan.</h1>
   <p class="lede" data-ms-field="lede">Three layouts, each with a private entrance and full-size laundry.</p>
 </section>
@@ -13,8 +14,10 @@ permalink: /floor-plans/
 <section class="plans" data-ms-section="plan-cards" data-ms-layout="cards/3-up">
   {% for plan in floorPlans %}
   <div class="plan-card" data-ms-record="floor-plan:{{ plan.slug }}">
+    <img class="plan-photo" src="{{ plan.image }}" alt="{{ plan.imageAlt }}" data-ms-field="photo">
     <h3 data-ms-field="name">{{ plan.name }}</h3>
-    <p class="specs" data-ms-field="specs">{{ plan.bedrooms }} bed · {{ plan.bathrooms }} bath · {{ plan.sqft }} sq ft</p>
+    <div class="spec-icons" aria-hidden="true"><span class="material-symbols-outlined">bed</span><span class="material-symbols-outlined">bathtub</span><span class="material-symbols-outlined">square_foot</span></div>
+    <p class="specs" data-ms-field="specs">{{ plan.bedrooms }} bed &middot; {{ plan.bathrooms }} bath &middot; {{ plan.sqft }} sq ft</p>
     <p class="price" data-ms-field="price">{{ plan.price }}</p>
   </div>
   {% endfor %}
