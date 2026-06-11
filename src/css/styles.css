@@ -76,3 +76,5 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--color-ink); line-hei
 }
 .promo-banner p { font-weight: 600; }
 .promo-banner a { color: #fff; }
+
+.hero-img { display: block; margin-top: var(--space-4); width: 100%; max-width: 760px; border-radius: var(--radius-md); }

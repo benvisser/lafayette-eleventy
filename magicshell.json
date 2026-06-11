@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "build": { "command": "npm run build", "output": "dist" },
+  "build": {
+    "command": "npm run build",
+    "output": "dist"
+  },
   "tokens": "./src/css/tokens.css",
   "collections": {
-    "floor-plans": { "source": "./src/_data/floorPlans.json" }
+    "floor-plans": {
+      "source": "./src/_data/floorPlans.json"
+    }
+  },
+  "assets": {
+    "source": "./src/img",
+    "public": "/img"
   }
 }
