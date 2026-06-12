@@ -468,3 +468,88 @@ details[open] > .faq-question::after {
     padding: var(--space-3) var(--space-2);
   }
 }
+
+.testimonial-cards {
+  background: var(--color-surface);
+  padding: var(--space-6) var(--space-4);
+}
+
+.tc-header {
+  text-align: center;
+  max-width: 540px;
+  margin: 0 auto var(--space-5);
+}
+
+.tc-header h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 500;
+  color: var(--color-ink);
+  margin: var(--space-1) 0 0;
+  line-height: 1.25;
+}
+
+.tc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tc-card {
+  background: var(--color-canvas);
+  border-radius: var(--radius-md);
+  border-top: 3px solid var(--color-accent);
+  padding: var(--space-4) var(--space-3);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tc-card blockquote {
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  flex: 1;
+}
+
+.tc-card blockquote::before {
+  content: '\201C';
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--color-accent);
+  margin-bottom: var(--space-1);
+}
+
+.tc-card blockquote p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-body);
+  margin: 0;
+}
+
+.tc-card figcaption {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-hairline);
+}
+
+.tc-card figcaption::before {
+  content: '\2014\00A0';
+  color: var(--color-accent);
+}
+
+@media (max-width: 743px) {
+  .testimonial-cards {
+    padding: var(--space-5) var(--space-3);
+  }
+  .tc-grid {
+    grid-template-columns: 1fr;
+  }
+}
